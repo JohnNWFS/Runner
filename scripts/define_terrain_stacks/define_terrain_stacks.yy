@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"define_terrain_stacks",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"define_terrain_stacks",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

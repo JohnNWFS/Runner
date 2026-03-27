@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"check_surface_below_player",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"check_surface_below_player",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

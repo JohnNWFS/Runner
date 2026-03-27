@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"game_resume",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"game_resume",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
